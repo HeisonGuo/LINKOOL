@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录 - 领库LINKOOL</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-left">
+                <a href="index.html" class="nav-item">首页</a>
+                <a href="text.html" class="nav-item" title="文字内容处理">文本</a>
+                <a href="image.html" class="nav-item" title="图像相关处理">图像</a>
+                <a href="audio.html" class="nav-item" title="音频相关处理">音频</a>
+                <a href="video.html" class="nav-item" title="视频与动画处理">视频</a>
+                <a href="document.html" class="nav-item" title="文件格式与内容处理">文档</a>
+                <a href="data.html" class="nav-item" title="数据分析与可视化">数据</a>
+                <a href="dev.html" class="nav-item" title="编程与技术支持">开发</a>
+                <a href="design.html" class="nav-item" title="UI/UX与创意设计">设计</a>
+                <a href="office.html" class="nav-item" title="日常工作提效">办公</a>
+                <a href="life.html" class="nav-item" title="非工作场景需求">生活</a>
+                <a href="ai.html" class="nav-item" title="人工智能应用聚合">AI</a>
+                <a href="api.html" class="nav-item" title="接口与服务调用">API</a>
+            </div>
+            <div class="nav-right">
+                <a href="login.html" class="login-btn active">登陆</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主内容区域 -->
+    <main class="main-container">
+        <!-- 登录表单 -->
+        <section class="auth-container">
+            <h2 class="auth-title">登录</h2>
+            <form id="login-form" class="auth-form">
+                <div class="form-group">
+                    <label for="email" class="form-label">邮箱</label>
+                    <input type="email" id="email" class="form-input" placeholder="请输入您的邮箱" required>
+                </div>
+                <div class="form-group">
+                    <label for="password" class="form-label">密码</label>
+                    <input type="password" id="password" class="form-input" placeholder="请输入您的密码" required>
+                </div>
+                <button type="submit" class="form-btn">登录</button>
+                <div class="auth-link">
+                    还没有账号？ <a href="register.html">立即注册</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Copyright ©2016-2024 领库LINKOOL | ICP备案号：粤ICP备2020030450号-3 | 版权所有</p>
+            <div class="footer-links">
+                <a href="#">友情链接</a>
+                <a href="#">免责声明</a>
+                <a href="#">关于我们</a>
+                <a href="#">意见反馈</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
